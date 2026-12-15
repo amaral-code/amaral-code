@@ -1,4 +1,63 @@
-# NovaTech: 30 projetos, uma empresa
+<div align="center">
+
+# Miguel Amaral
+
+**Dados, análise e decisão.** SQL · Python · Machine Learning · BI · Salesforce
+
+Ciência da Computação na FIAP (2026 a 2030) · Técnico em Ciência de Dados pelo Senac São Paulo · São Paulo, Brasil
+
+<a href="https://amaral-code.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-amaral--code.github.io-e5342e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
+<a href="https://www.linkedin.com/in/miguel-amaral-41a51b284/"><img src="https://img.shields.io/badge/LinkedIn-Miguel_Amaral-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://public.tableau.com/app/profile/miguel.amaral4501"><img src="https://img.shields.io/badge/Tableau_Public-pain%C3%A9is-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau Public"></a>
+
+</div>
+
+## Sobre
+
+Trabalho com dado do arquivo bruto até a decisão: a pergunta de negócio primeiro, depois o SQL, a estatística, o modelo e o painel que alguém de fato usa. Cada projeto aqui tem testes, CI e um registro do que deu errado antes de dar certo.
+
+Procuro **estágio em dados**: análise, ciência de dados, BI, CRM e IA aplicada.
+
+| Repositórios públicos | Commits | Certificados | Prêmios |
+| :---: | :---: | :---: | :---: |
+| **59** | **800+** | **28** | **4** |
+
+## Prêmios
+
+- **1º lugar, Hackathon Gemini for Education** (Inteli e Medicina USP, com o Google), com o [Mentor Noturno](https://github.com/amaral-code/mentor-app)
+- **2º lugar geral e prêmio Visão de Negócios, Inteli Camp** (com a Azul Linhas Aéreas), com o [OmniBridge](https://github.com/amaral-code/Intelicamp)
+- **Campeão local e Global Nominee, NASA Space Apps Challenge 2026**, com o [Armstrong Maps](https://www.armstrongmaps.us)
+- **2º lugar, Campeonato de Robótica** do Senac São Paulo
+
+## Projetos em destaque
+
+| Projeto | Resultado |
+| --- | --- |
+| [Cartão corporativo do governo](https://github.com/amaral-code/gastos-publicos-sql) | 441 mil transações viram fila de auditoria com limite legal, Lei de Benford e desvio robusto |
+| [Safra x clima](https://github.com/amaral-code/safra-clima-sql) | 17 anos do IBGE contra 940 mil dias do INMET: a seca de 2022 custou 16,1 milhões de toneladas de soja |
+| [Funil e atribuição no GA4](https://github.com/amaral-code/funil-atribuicao-sql) | seis modelos de atribuição no BigQuery; a busca orgânica sobe de 33% para 41,9% do crédito |
+| [Comex Stat incremental](https://github.com/amaral-code/comex-incremental-sql) | 11,8 milhões de linhas com histórico de cada número (SCD2) e MERGE por partição |
+| [Lead scoring em produção](https://github.com/amaral-code/mlops-lead-scoring-aws) | AUC 0,716; os 20% de maior score trazem 41,5% das conversões. API na Lambda com MLflow e drift |
+| [Migração para o Salesforce](https://github.com/amaral-code/crm-data-migration) | 14.320 registros carregados e 639 duplicatas achadas com precisão e recall de 100% |
+| [Painel de RevOps no Power BI](https://github.com/amaral-code/powerbi-revops-kpis) | MRR, churn, LTV, CAC e forecast: 442 de 442 números iguais ao recálculo em pandas |
+| [Mentor Noturno](https://github.com/amaral-code/mentor-app) | plataforma de estudos para o ENEM, web e app mobile, com 1.022 testes ([no ar](https://mentor-app-kappa.vercel.app)) |
+
+## Stack
+
+| | |
+| --- | --- |
+| **Análise e BI** | <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"> <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau"> <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel"> |
+| **Ciência de dados e ML** | <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit--learn"> <img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat-square&logo=xgboost&logoColor=white" alt="XGBoost"> <img src="https://img.shields.io/badge/statsmodels-4051B5?style=flat-square&logo=python&logoColor=white" alt="statsmodels"> <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow"> <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"> |
+| **CRM** | <img src="https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="Salesforce"> <img src="https://img.shields.io/badge/Apex-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="Apex"> <img src="https://img.shields.io/badge/LWC-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="LWC"> <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n"> |
+| **Engenharia e nuvem** | <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery"> <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB"> <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white" alt="dbt"> <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow"> <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark"> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS"> <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"> |
+
+## Certificações
+
+**Duke University:** MLOps | Machine Learning Operations · **University of Michigan:** Applied Data Science with Python, Statistics with Python · **UC Davis:** Learn SQL Basics for Data Science · **Tableau:** Business Intelligence Analyst · **Salesforce:** Sales Operations · **Imperial College London:** Mathematics for Machine Learning · **Google:** Data Analytics · **FIAP:** DevOps
+
+Todas com link de verificação no [portfólio](https://amaral-code.github.io/#certificacoes).
+
+## NovaTech: 30 projetos, uma empresa
 
 A NovaTech é uma empresa de software B2B fictícia. Os 30 repositórios abaixo são o mesmo negócio visto por camadas: o CRM no Salesforce, os dados na AWS, a análise, os modelos, a produção e a tela de quem decide. Todos partem do mesmo [gerador de dados](https://github.com/amaral-code/novatech-data-generator), e por isso um projeto usa a entrega de outro.
 
@@ -10,7 +69,7 @@ Cada repositório segue o mesmo padrão:
 - runbook;
 - CI verde e release por tag.
 
-## Como os projetos se ligam
+### Como os projetos se ligam
 
 ```mermaid
 flowchart LR
@@ -25,9 +84,9 @@ flowchart LR
     A --> C
 ```
 
-## Os 30
+### Os 30
 
-### Base e CRM
+#### Base e CRM
 
 | # | Projeto | O que é |
 | --- | --- | --- |
@@ -38,7 +97,7 @@ flowchart LR
 | 21 | [crm-lwc-apex-lead-insights](https://github.com/amaral-code/crm-lwc-apex-lead-insights) | o score do lead na tela do vendedor, com LWC e Apex |
 | 30 | [cpq-pricing-analytics](https://github.com/amaral-code/cpq-pricing-analytics) | cotação, aprovação de desconto e análise de margem |
 
-### Dados e infraestrutura
+#### Dados e infraestrutura
 
 | # | Projeto | O que é |
 | --- | --- | --- |
@@ -51,7 +110,7 @@ flowchart LR
 | 24 | [data-quality-observability](https://github.com/amaral-code/data-quality-observability) | contratos e observabilidade de dados |
 | 28 | [spark-revops-at-scale](https://github.com/amaral-code/spark-revops-at-scale) | pandas contra Spark, medido até 120 milhões de eventos |
 
-### Análise
+#### Análise
 
 | # | Projeto | O que é |
 | --- | --- | --- |
@@ -62,7 +121,7 @@ flowchart LR
 | 13 | [ab-testing-campaigns](https://github.com/amaral-code/ab-testing-campaigns) | teste A/B de campanha de e-mail |
 | 26 | [marketing-attribution](https://github.com/amaral-code/marketing-attribution) | atribuição de marketing |
 
-### Modelos
+#### Modelos
 
 | # | Projeto | O que é |
 | --- | --- | --- |
@@ -73,7 +132,7 @@ flowchart LR
 | 18 | [cross-sell-recommender](https://github.com/amaral-code/cross-sell-recommender) | recomendação de cross-sell avaliada contra a verdade do gerador |
 | 25 | [uplift-modeling-campaigns](https://github.com/amaral-code/uplift-modeling-campaigns) | uplift: para quem a ligação muda o resultado |
 
-### Produção e uso
+#### Produção e uso
 
 | # | Projeto | O que é |
 | --- | --- | --- |
@@ -81,7 +140,3 @@ flowchart LR
 | 20 | [ai-sales-assistant](https://github.com/amaral-code/ai-sales-assistant) | assistente de vendas com IA no Salesforce, com dado pessoal mascarado |
 | 27 | [rag-sales-knowledge](https://github.com/amaral-code/rag-sales-knowledge) | base de conhecimento de vendas com RAG e avaliação |
 | 29 | [novatech-revenue-cockpit](https://github.com/amaral-code/novatech-revenue-cockpit) | o cockpit da diretoria, com os modelos 14, 15, 16 e 18 fixados por hash |
-
-## Ferramentas
-
-Salesforce (vendas, casos de atendimento, Apex, LWC, Flow, aprovação) · AWS (S3, Lambda, Glue, Athena, EventBridge) · Terraform · dbt · Airflow · Spark · SQL · Python (pandas, scikit-learn, statsmodels) · Tableau · Power BI · Streamlit · Docker · GitHub Actions
