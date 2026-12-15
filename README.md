@@ -39,7 +39,7 @@ Procuro **estágio em dados**: análise, ciência de dados, BI, CRM e IA aplicad
 | [Comex Stat incremental](https://github.com/amaral-code/comex-incremental-sql) | 11,8 milhões de linhas com histórico de cada número (SCD2) e MERGE por partição |
 | [Lead scoring em produção](https://github.com/amaral-code/mlops-lead-scoring-aws) | AUC 0,716; os 20% de maior score trazem 41,5% das conversões. API na Lambda com MLflow e drift |
 | [Migração para o Salesforce](https://github.com/amaral-code/crm-data-migration) | 14.320 registros carregados e 639 duplicatas achadas com precisão e recall de 100% |
-| [Painel de RevOps no Power BI](https://github.com/amaral-code/powerbi-revops-kpis) | MRR, churn, LTV, CAC e forecast: 442 de 442 números iguais ao recálculo em pandas |
+| [Painel de RevOps no Power BI](https://github.com/amaral-code/powerbi-revops-kpis) | MRR, churn, LTV, CAC e forecast: 458 de 458 números iguais ao recálculo em pandas |
 | [Mentor Noturno](https://github.com/amaral-code/mentor-app) | plataforma de estudos para o ENEM, web e app mobile, com 1.022 testes ([no ar](https://mentor-app-kappa.vercel.app)) |
 
 ## Stack
