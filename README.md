@@ -36,7 +36,7 @@ Procuro **estágio em dados**: análise, ciência de dados, BI, CRM e IA aplicad
 | [Quanta energia comprar para amanhã?](https://github.com/amaral-code/power-load-forecast) | previsão diária da carga do país: erra 2,2%, contra 4,7% ao repetir a semana anterior e 3,2% da programação do ONS |
 | [Emprego e salário em tecnologia](https://github.com/amaral-code/tech-jobs-brazil) | 434 milhões de registros oficiais em SQL: o mesmo perfil de desenvolvedor ganha 22% menos em Pernambuco que em São Paulo |
 | [Quem vai pedir demissão?](https://github.com/amaral-code/attrition-modeling) | 772 mil registros reais: os 10% com maior risco concentram 23% dos pedidos; sexo, raça e deficiência quase não mudam o acerto |
-| [Onde o ônibus fica preso](https://github.com/amaral-code/bus-speed-monitor) | posição de cada ônibus do BRT do Rio por minuto: cinco trechos seguram 26 dos 355 ônibus no pico da manhã |
+| [Onde o ônibus fica preso](https://github.com/amaral-code/bus-speed-monitor) | posição de cada ônibus do BRT do Rio por minuto: cinco trechos seguram 26 dos 362 ônibus no pico da tarde, e os dois piores são os mesmos o dia todo |
 | [Preço dos combustíveis toda semana](https://github.com/amaral-code/fuel-price-pipeline) | pipeline semanal com dbt e testes: em duas semanas chegam ao posto 81 centavos de cada real de alta e 29 de cada real de queda da gasolina |
 | [Atraso custa duas estrelas](https://github.com/amaral-code/olist-late-delivery) | 100 mil pedidos: atrasar tira 1,98 estrela, e prazo por rota em quatro estados evita 749 atrasos |
 | [Radar de juros, inflação e crédito](https://github.com/amaral-code/macro-credit-monitor) | painel que se atualiza todo dia útil; o Focus erra a inflação de 12 meses em 1,8 ponto |
