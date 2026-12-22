@@ -20,7 +20,7 @@ Procuro **estágio em dados**: análise, ciência de dados, BI, CRM e IA aplicad
 
 | Repositórios públicos | Commits | Certificados | Prêmios |
 | :---: | :---: | :---: | :---: |
-| **67** | **800+** | **28** | **4** |
+| **68** | **800+** | **28** | **4** |
 
 ## Prêmios
 
@@ -33,6 +33,7 @@ Procuro **estágio em dados**: análise, ciência de dados, BI, CRM e IA aplicad
 
 | Projeto | Resultado |
 | --- | --- |
+| [Rede de postos para frotas](https://github.com/amaral-code/rede-postos-combustivel) | 2,5 milhões de preços da ANP: escolher pelo preço médio de 13 semanas economiza 20 centavos por litro de diesel, e a lista ainda rende 84% um ano depois |
 | [Aviso antes da recuperação judicial](https://github.com/amaral-code/balancos-recuperacao-cvm) | 7,6 mil balanços da CVM: com alerta do auditor e prejuízo alto, 13% das companhias pedem recuperação em um ano; sem os dois, menos de 0,5% |
 | [Conexão perdida](https://github.com/amaral-code/atrasos-voos-anac) | 3,8 milhões de voos da ANAC: um mínimo de conexão por aeroporto e período perde de 3,7% a 6,5% menos conexões que 60 minutos fixos |
 | [Calote novo ou antigo?](https://github.com/amaral-code/credito-inadimplencia-scr) | 14,3 milhões de linhas do Banco Central: em 2026 a alta da inadimplência virou calote novo, R$ 47 bi contra R$ 24 bi do antigo |
