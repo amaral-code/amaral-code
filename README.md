@@ -20,7 +20,7 @@ Procuro **estágio em dados**: análise, ciência de dados, BI, CRM e IA aplicad
 
 | Repositórios públicos | Commits | Certificados | Prêmios |
 | :---: | :---: | :---: | :---: |
-| **59** | **800+** | **28** | **4** |
+| **65** | **800+** | **28** | **4** |
 
 ## Prêmios
 
