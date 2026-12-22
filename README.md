@@ -37,7 +37,7 @@ Procuro **estágio em dados**: análise, ciência de dados, BI, CRM e IA aplicad
 | [Aviso antes da recuperação judicial](https://github.com/amaral-code/balancos-recuperacao-cvm) | 7,6 mil balanços da CVM: com alerta do auditor e prejuízo alto, 13% das companhias pedem recuperação em um ano; sem os dois, menos de 0,5% |
 | [Conexão perdida](https://github.com/amaral-code/atrasos-voos-anac) | 3,8 milhões de voos da ANAC: um mínimo de conexão por aeroporto e período perde de 3,7% a 6,5% menos conexões que 60 minutos fixos |
 | [Calote novo ou antigo?](https://github.com/amaral-code/credito-inadimplencia-scr) | 14,3 milhões de linhas do Banco Central: em 2026 a alta da inadimplência virou calote novo, R$ 47 bi contra R$ 24 bi do antigo |
-| [Energia jogada fora](https://github.com/amaral-code/cortes-energia-ons) | 21,6% da energia eólica e solar foi cortada em 2026; uma bateria para aproveitá-la se paga até R$ 351 por kWh |
+| [Energia jogada fora](https://github.com/amaral-code/cortes-energia-ons) | 21,6% da energia eólica e solar foi cortada em 2026; uma bateria para aproveitá-la se paga até R$ 269 por kWh, já com a operação |
 | [Cartão corporativo do governo](https://github.com/amaral-code/gastos-publicos-sql) | 441 mil transações viram fila de auditoria com limite legal, Lei de Benford e desvio robusto |
 | [Safra x clima](https://github.com/amaral-code/safra-clima-sql) | 17 anos do IBGE contra 940 mil dias do INMET: a seca de 2022 custou 16,1 milhões de toneladas de soja |
 | [Funil e atribuição no GA4](https://github.com/amaral-code/funil-atribuicao-sql) | seis modelos de atribuição no BigQuery; a busca orgânica sobe de 33% para 41,9% do crédito |
