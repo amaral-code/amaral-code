@@ -4,7 +4,7 @@
 
 **Dados, análise e decisão.** SQL · Python · Machine Learning · BI · Salesforce
 
-Ciência da Computação na FIAP (2026 a 2030) · Técnico em Ciência de Dados pelo Senac São Paulo · São Paulo, Brasil
+Ciência da Computação na FIAP (início em fevereiro de 2027) · Técnico em Ciência de Dados pelo Senac São Paulo · São Paulo, Brasil
 
 <a href="https://amaral-code.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-amaral--code.github.io-e5342e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
 <a href="https://www.linkedin.com/in/miguel-amaral-41a51b284/"><img src="https://img.shields.io/badge/LinkedIn-Miguel_Amaral-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -20,7 +20,7 @@ Procuro **estágio em dados**: análise, ciência de dados, BI, CRM e IA aplicad
 
 | Repositórios públicos | Commits | Certificados | Prêmios |
 | :---: | :---: | :---: | :---: |
-| **78** | **800+** | **28** | **4** |
+| **78** | **800+** | **33** | **4** |
 
 ## Prêmios
 
@@ -67,6 +67,8 @@ Procuro **estágio em dados**: análise, ciência de dados, BI, CRM e IA aplicad
 | **Engenharia e nuvem** | <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery"> <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB"> <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white" alt="dbt"> <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow"> <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark"> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS"> <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"> |
 
 ## Certificações
+
+**Oracle:** Cloud Infrastructure Architect Associate, OCI Foundations, OCI AI Foundations, AI Database Foundations · **Databricks:** Databricks Fundamentals
 
 **Duke University:** MLOps | Machine Learning Operations · **University of Michigan:** Applied Data Science with Python, Statistics with Python · **UC Davis:** Learn SQL Basics for Data Science · **Tableau:** Business Intelligence Analyst · **Salesforce:** Sales Operations · **Imperial College London:** Mathematics for Machine Learning · **Google:** Data Analytics · **FIAP:** DevOps
 
